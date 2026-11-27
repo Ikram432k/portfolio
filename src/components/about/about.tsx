@@ -5,11 +5,7 @@ return(
         <h5>Get to Know</h5>
         <h2>About me</h2>
         <p>
-        Hi, i am ikram . I am a Frontend developer Looking for carrier 
-        opportunities to improve my skills and knowledge at web development.
-        I completed my Bachelor of Engineering at Dr.Mahalingam College of 
-        Engineering and technology specilaized at computer science. I learned about 
-        Frontend development at The Odin Project's Full Stack JavaScript Curriculum.
+        Hi, I'm Ikram Mohideen, a Full Stack Developer (3+ years) specializing in React.js, TypeScript, Node.js, and SQL. My experience spans high-performance frontend architecture—achieving up to 50% faster load times and a 20% drop in bounce rate on Steve AI 2.0—as well as REST APIs, multi-currency billing workflows, and payment integrations (Braintree and Razorpay). Recognized as Best Performer of the Year, I focus on clean, reusable UI, reliable unit testing with Jest, and smooth end-to-end user experiences.
         </p>
         <a href="#contact" className="btn btn-primary">Let's Talk</a>
     </Div>

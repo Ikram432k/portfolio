@@ -1,10 +1,10 @@
 export const projectData = [
-    {
-        path: require('../screenshots/blog.png'),
-        title: 'Blog',
-        code: 'https://github.com/Ikram432k/blog-client-repo',
-        demo: 'https://ikram432k.github.io/blog-client-repo/',
-    },
+    // {
+    //     path: require('../screenshots/blog.png'),
+    //     title: 'Blog',
+    //     code: 'https://github.com/Ikram432k/blog-client-repo',
+    //     demo: 'https://ikram432k.github.io/blog-client-repo/',
+    // },
     {
         path: require('../screenshots/shopping-cart.png'),
         title: 'Shopping Cart',
@@ -26,19 +26,19 @@ export const projectData = [
         code: 'https://github.com/Ikram432k/where-is-waldo',
         demo: 'https://ikram432k.github.io/where-is-waldo/',
     },
-    {
-        path: require('../screenshots/members-only.png'),
-        title: 'Members only',
-        code: 'https://github.com/Ikram432k/Project-Members-Only',
-        demo: 'https://fierce-cove-31113.herokuapp.com/',
-    },
-    {
-        path: require('../screenshots/weather-app.png'),
-        title: 'Weather App',
-        description: 'In Weather app user can enter their desired location and check the weather report',
-        code: 'https://github.com/Ikram432k/weather_app',
-        demo: 'https://ikram432k.github.io/weather_app/',
-    },
+    // {
+    //     path: require('../screenshots/members-only.png'),
+    //     title: 'Members only',
+    //     code: 'https://github.com/Ikram432k/Project-Members-Only',
+    //     demo: 'https://fierce-cove-31113.herokuapp.com/',
+    // },
+    // {
+    //     path: require('../screenshots/weather-app.png'),
+    //     title: 'Weather App',
+    //     description: 'In Weather app user can enter their desired location and check the weather report',
+    //     code: 'https://github.com/Ikram432k/weather_app',
+    //     demo: 'https://ikram432k.github.io/weather_app/',
+    // },
     {
         path: require('../screenshots/memory-card.png'),
         title: 'Memory Card',

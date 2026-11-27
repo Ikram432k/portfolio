@@ -6,7 +6,7 @@ return(
     <Header>
         <div className="container header_container">
             <h1>Hi I'm Ikram Mohideen</h1>
-            <h3 className="text-light">Frontend Developer</h3>
+            <h3 className="text-light">Full Stack Developer</h3>
             <HeadBtns/>
             <HeadSocial />
             <a href="#contact" className="scroll_down">Scroll Down</a> 

@@ -39,10 +39,10 @@ export const data = [
       path: require('../assets/git.webp'),
       title: 'Git',
     },
-    {
-      path: require('../assets/firebase.webp'),
-      title: 'Firebase',
-    },
+    // {
+    //   path: require('../assets/firebase.webp'),
+    //   title: 'Firebase',
+    // },
     // {
     //   path: require('../assets/webpack.png'),
     //   title: 'Webpack',
@@ -50,6 +50,10 @@ export const data = [
     {
       path: require('../assets/npm.png'),
       title: 'NPM',
+    },
+    {
+      path: require('../assets/database.png'),
+      title: 'SQL',
     },
   ];
   
